@@ -59,7 +59,7 @@
 🔗 [커밋 컨벤션](https://github.com/likelion-reactproject-lab12/together/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)   
 🔗 [코드 컨벤션](https://github.com/likelion-reactproject-lab12/together/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 🔗 [PR 컨벤션](https://github.com/likelion-reactproject-lab12/together/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)  
-🔗 [브랜치 전략]()   
+🔗 [브랜치 컨벤션 & 전략](https://github.com/likelion-reactproject-lab12/together/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EC%A0%84%EB%9E%B5)   
 
 ## ✨ Settings
 
