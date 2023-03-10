@@ -48,11 +48,13 @@
 </details>
 
 <details>
-<summary> 주간 스프린트 회고</summary>
+<summary>스프린트 회고</summary>
 
-- [**Week 1**]()  
-- [**Week 2**]()  
-- [**Week 3**]()  
+- [**Sprint 1**]()  
+- [**Sprint 2**]()  
+- [**Sprint 3**]()  
+- [**Sprint 4**]()  
+- [**Sprint 5**]()
 - [**템플릿**](https://github.com/LikeLion-VJS10/TAING10/wiki/Weekly-Sprint-template)  
 
 </details>
