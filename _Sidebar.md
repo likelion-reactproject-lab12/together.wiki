@@ -58,7 +58,7 @@
 
 ## Ground Rule
 
-[**커밋 컨벤션**]()  
+[**커밋 컨벤션**](https://github.com/likelion-reactproject-lab12/together/wiki/%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [**코딩 컨벤션**]()  
 [**브랜치 컨벤션**]()  
 [**Eslint 설정**]()  
