@@ -1,18 +1,25 @@
-- prettier 설치
-```bash
+# ✨ prettier 설치
+```
 npm install prettier --save-dev --save-exact
 ```
 
-- ESLint와 prettier 충돌방지를 위한 플러그인
-```bash
+***
+
+
+### ✨ ESLint와 prettier 충돌방지를 위한 플러그인
+```
 npm install eslint-plugin-prettier eslint-config-prettier --save-dev
 ```
+| 플러그인 | 설명 |
+|:---:|---|
+|`eslint-config-prettier`|eslint의 규칙 중 필요 없거나, prettier와 충돌이 발생하는 규칙을 off 하는 패키지|
+|`eslint-plugin-prettier`|prettier의 규칙을 eslint formatting 규칙에 추가하는 패키지|
 
-- eslint-config-prettier: eslint의 규칙 중 필요 없거나, prettier와 충돌이 발생하는 규칙을 off 하는 패키지
-- eslint-plugin-prettier: prettier의 규칙을 eslint formatting 규칙에 추가하는 패키지
+***
 
-prettierc.cjs
-```bash
+
+### ✨ `prettierc.cjs`
+```JS
 module.exports = {
   // 화살표 함수 식 매개변수 () 생략 여부 (ex: (a) => a)
   arrowParens: "always",
