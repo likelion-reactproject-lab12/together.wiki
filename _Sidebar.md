@@ -3,7 +3,7 @@
 
 #### <a href="https://excessive-guavaberry-a83.notion.site/2GETHER-b6803c31665a414387621d092aa5ae56">📌 팀노션</a>
 
-#### <a href="https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC">📌 기타 참고 링크</a>
+#### <"">📌 기타 참고 링크</a>
 
  
 ## Progress
