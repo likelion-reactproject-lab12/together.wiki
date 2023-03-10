@@ -1,6 +1,5 @@
- 프로젝트에 등록된 이슈 제목과 동일해야함(아래와같이… 모르겠으면 물어보긔)
-
 https://github.com/likelion-reactproject-lab12/together/tree/develop
+
 > **`clone` 후 `main` 브랜치에서 진행하는 것이 아닌 새로운 `develop` 브랜치를 생성 후 프로젝트 진행**
 > 
 > 
@@ -46,4 +45,8 @@ https://github.com/likelion-reactproject-lab12/together/tree/develop
 > ```
 > 
 
-“**개인” 원격 저장소**에서 “**organization” 원격 저장소**로 **PR**
+>**개인” 원격 저장소**에서 “**organization” 원격 저장소**로 **PR**
+>
+>**PR시 프로젝트에 등록된 이슈와 제목이 같아야합니다.** [예시](https://github.com/likelion-reactproject-lab12/together/pull/6)
+>
+>
