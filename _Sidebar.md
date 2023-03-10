@@ -37,11 +37,13 @@
 </details>
   
 <details>
-<summary> 주간 스프린트 회의</summary>
+<summary>스프린트 회의</summary>
 
-- [**Week 1**]()  
-- [**Week 2**]()  
-- [**Week 2**]()  
+- [**Sprint 1**]()  
+- [**Sprint 2**]()  
+- [**Sprint 3**]()  
+- [**Sprint 4**]()  
+- [**Sprint 5**]()  
 - [**템플릿**]() 
 
 </details>
