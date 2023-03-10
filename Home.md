@@ -20,12 +20,15 @@ LikeLion FE School 4th - React Project LAB 12 'TAING' Project ⚡️
 ***
 
 
+
 # 구성원
 |강수영|구아영|김주현|박세은|변경섭|임철진|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |🏊‍♀️|🍠|🦉|☕️|🚇|🔩👖|
 
 
+
+***
 
 
 
@@ -47,6 +50,10 @@ LikeLion FE School 4th - React Project LAB 12 'TAING' Project ⚡️
 
 
 
+***
+
+
+
 # 프로젝트 목표
 
 ## 1️⃣ `같이`
@@ -57,6 +64,10 @@ LikeLion FE School 4th - React Project LAB 12 'TAING' Project ⚡️
 
 ## 3️⃣ `성장`
 데일리스크럼과 회고/기록을 통해 프로젝트 목표에 기반한 성장 및 기록
+
+
+
+***
 
 
 
