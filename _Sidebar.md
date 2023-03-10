@@ -31,8 +31,7 @@
 - [**2023년 3월 26일(일)**](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-26%EC%9D%BC(%EC%9D%BC))
 - [**2023년 3월 27일(월)**](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-27%EC%9D%BC(%EC%9B%94))
 - [**2023년 3월 28일(화)**](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-28%EC%9D%BC(%ED%99%94))
-- [**2023년 3월 29일(수)**]
-- [**2023년 3월 30일(목)**]
+
 
 </details>
   
