@@ -36,14 +36,14 @@ LikeLion FE School 4th - React Project LAB 12 'TAING' Project ⚡️
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | | | 1 | 2 | 3 | 4 | 5 |
 | | |  |  |  |  |  |
-| 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| | |  | **🔥시작** |  |  |  |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| 6 | 7 | 8 | **9**&nbsp;<sup>D-20</sup> | 10&nbsp;<sup>D-19</sup> | 11&nbsp;<sup>D-18</sup> | 12&nbsp;<sup>D-17</sup> |
+| | |  | 기획/목표 발표<br />**🔥시작** |  |  |  |
+| 13&nbsp;<sup>D-16</sup> | 14&nbsp;<sup>D-15</sup> | 15&nbsp;<sup>D-14</sup> | 16&nbsp;<sup>D-13</sup> | 17&nbsp;<sup>D-12</sup> | 18&nbsp;<sup>D-11</sup> | 19&nbsp;<sup>D-10</sup> |
 | | |  |  |  |  |  |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| | |  |  |  |  |  |
-| 27 | 28 | 29 | 30 | 31 |            |            |
-| | | **🎤발표** |  |  |  |  |
+| 20&nbsp;<sup>D-9</sup> | 21&nbsp;<sup>D-8</sup> | 22&nbsp;<sup>D-7</sup> | 23&nbsp;<sup>D-6</sup> | 24&nbsp;<sup>D-5</sup> | 25&nbsp;<sup>d-D</sup> | 26&nbsp;<sup>D-3</sup> |
+| | | |  |  |  |  |  
+| 27&nbsp;<sup>D-2</sup> | 28&nbsp;<sup>D-1</sup> | **29**&nbsp;<sup>D-day</sup> | 30 | 31 |            |            |
+| 작업 마무리 | [발표 준비]() | **🔥발표** |  |  |  |  |
 
 
 
