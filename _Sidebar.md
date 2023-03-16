@@ -44,7 +44,7 @@
 <summary>스프린트 회고</summary>
 
 - [Template](https://github.com/LikeLion-VJS10/TAING10/wiki/Weekly-Sprint-template)    
-- [Sprint 1]()   
+- [Sprint 1](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-1)   
 - [Sprint 2]()   
 - [Sprint 3]()   
 - [Sprint 4]()   
