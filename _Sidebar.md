@@ -36,7 +36,7 @@
 - [Sprint 1](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-1)  
 - [Sprint 2](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-2)  
 - [Sprint 3](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-3)  
-- [Sprint 4]()  
+- [Sprint 4](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-4)  
 - [Sprint 5]()  
 - [Sprint 6]()  
 - [Sprint 7](https://github.com/likelion-reactproject-lab12/together/wiki/Sprint-7)  
