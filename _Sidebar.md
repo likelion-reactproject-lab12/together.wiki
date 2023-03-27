@@ -9,22 +9,16 @@
 
 - [Template](https://github.com/LikeLion-VJS10/TAING10/wiki/daily-scrum-template)
 - [2023 3/10 (금)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-10%EC%9D%BC(%EA%B8%88))  
-- [2023 3/11 (토)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-11%EC%9D%BC(%ED%86%A0))  
-- [2023 3/12 (일)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-12%EC%9D%BC(%EC%9D%BC))  
 - [2023 3/13 (월)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-13%EC%9D%BC(%EC%9B%94))  
 - [2023 3/14 (화)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-14%EC%9D%BC(%ED%99%94))
 - [2023 3/15 (수)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-15%EC%9D%BC(%EC%88%98))
 - [2023 3/16 (목)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-16%EC%9D%BC(%EB%AA%A9))
 - [2023 3/17 (금)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-17%EC%9D%BC(%EA%B8%88))
-- [2023 3/18 (토)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-18%EC%9D%BC(%ED%86%A0))
-- [2023 3/19 (일)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-19%EC%9D%BC(%EC%9D%BC))
 - [2023 3/20 (월)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-20%EC%9D%BC(%EC%9B%94))
 - [2023 3/21 (화)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-21%EC%9D%BC(%ED%99%94))
 - [2023 3/22 (수)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-22%EC%9D%BC(%EC%88%98))
 - [2023 3/23 (목)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-23%EC%9D%BC(%EB%AA%A9))
 - [2023 3/24 (금)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-24%EC%9D%BC(%EA%B8%88))
-- [2023 3/25 (토)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-25%EC%9D%BC(%ED%86%A0))
-- [2023 3/26 (일)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-26%EC%9D%BC(%EC%9D%BC))
 - [2023 3/27 (월)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-27%EC%9D%BC(%EC%9B%94))
 - [2023 3/28 (화)](https://github.com/likelion-reactproject-lab12/together/wiki/2023%EB%85%84-3%EC%9B%94-28%EC%9D%BC(%ED%99%94))
 </details>
@@ -43,16 +37,6 @@
 - [Sprint 8]()  
 </details>
 
-<details>
-<summary>스프린트 회고</summary>
-
-- [Template](https://github.com/LikeLion-VJS10/TAING10/wiki/Weekly-Sprint-template)    
-- [Sprint 1]()   
-- [Sprint 2]()   
-- [Sprint 3]()   
-- [Sprint 4]()   
-- [Sprint 5]()     
-</details>
 
 
 
